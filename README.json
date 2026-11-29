@@ -19,7 +19,7 @@
             "open_issues": 750,
             "owner": "jpuri",
             "repo": "react-draft-wysiwyg",
-            "stars": 6447,
+            "stars": 6446,
             "topics": [
               "draft-js",
               "javascript",
@@ -1420,7 +1420,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:28:52.178Z",
+    "last_updated": "2026-11-29T20:48:14.385Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of Draft.js resources",
