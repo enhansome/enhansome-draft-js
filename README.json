@@ -956,8 +956,8 @@
             "id": 62980900,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-29T13:07:34Z",
-            "open_issues": 53,
+            "last_commit": "2026-12-01T03:52:59Z",
+            "open_issues": 55,
             "owner": "HubSpot",
             "repo": "draft-convert",
             "stars": 476,
@@ -1420,7 +1420,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T02:57:27.016Z",
+    "last_updated": "2026-12-02T11:08:17.299Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of Draft.js resources",
